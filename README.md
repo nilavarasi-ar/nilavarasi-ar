@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="C:\Users\User\Downloads\portfolio-banner.png" alt="QA Automation Specialist" width="100%">
+<img src="./portfolio-banner.png" alt="QA Automation Specialist" width="100%">
 
 ![Quality Engineering](https://img.shields.io/badge/QUALITY_ENGINEERING-0B1E3D?style=for-the-badge)
 ![Test Automation](https://img.shields.io/badge/TEST_AUTOMATION-D4AF37?style=for-the-badge&labelColor=0B1E3D)
